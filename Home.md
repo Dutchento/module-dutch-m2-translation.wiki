@@ -22,7 +22,9 @@ There are more translation engines then CrowdIn: OneSkyApp, Transifex, Straker S
 Go to https://crowdin.com/project/magento-2/nl#/Head and translate files.
 
 #### Contributing to tasks mentioned on this page
-You're welcome to join. Let's figure things out together.
+You're welcome to join. Let's figure things out together:
+- [21 september: MUG Utrecht on translations](http://www.meetup.com/Magento-User-Group-Utrecht/events/232890555/)
+- [24 september: Hackathon](http://www.meetup.com/Magento-User-Group-Utrecht/events/233180951/)
 
 ## Third party translations
 + https://github.com/ho-nl/magento2-nl_NL
