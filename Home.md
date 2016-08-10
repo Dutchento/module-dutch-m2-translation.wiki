@@ -8,20 +8,20 @@ Currently the official Magento 2 translations are managed via [CrowndIn](https:/
 
 Goal of this Dutchento project is to streamline the process of translation, offering of translation strings and communication on translations in the community.
 
-### Task: Improve offering of CrowdIn sources
+#### Task: Improve offering of CrowdIn sources
 Currently the official CrowdIn project links (through its description) to an extremely ugly link http://107.170.242.99/download.php which takes ages to load and then allows you to download all languages. This could be improved by running a cronjob instead which downloads only the Dutch files periodically and uploads them to a central Dutchento repository (this repo?).
 
-### Task: Improve language pack structure
+#### Task: Improve language pack structure
 Most of the language packs currently offered are bundeling their translations in a single CSV file plus a definition file (`language.xml`). Instead, it might be better to separate CSV strings per Magento module, which allows for better searching and also allows for easy addition of third party extensions.
 
-### Task: Investigate alternatives to CrowdIn
+#### Task: Investigate alternatives to CrowdIn
 There are more translation engines then CrowdIn: OneSkyApp, Transifex, Straker Solutions. Perhaps these alternatives should be embraced as well.
 
 ## Contributing
-### Contributing to translations
+#### Contributing to translations
 Go to https://crowdin.com/project/magento-2/nl#/Head and translate files.
 
-### Contributing to tasks mentioned on this page
+#### Contributing to tasks mentioned on this page
 You're welcome to join. Let's figure things out together.
 
 ## Third party translations
