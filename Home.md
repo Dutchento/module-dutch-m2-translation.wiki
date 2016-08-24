@@ -30,3 +30,4 @@ You're welcome to join. Let's figure things out together:
 + https://github.com/ho-nl/magento2-nl_NL
 + https://github.com/Adwise/magento2-nl_NL-language
 + https://bitbucket.org/creaminternet/language-modules-nl_nl.git
+- https://github.com/Magento2Translations/language_nl_nl
