@@ -31,3 +31,6 @@ You're welcome to join. Let's figure things out together:
 + https://github.com/Adwise/magento2-nl_NL-language
 + https://bitbucket.org/creaminternet/language-nl_nl.git
 - https://github.com/Magento2Translations/language_nl_nl
+
+## Other notes
+- https://github.com/akeneo/php-crowdin-api / https://github.com/akeneo/nelson
